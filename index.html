@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Dashboard | Personal Mission Control</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="glass-container">
+        <aside class="sidebar">
+            <div class="profile">
+                <div class="avatar">A</div>
+                <h2>aratotrulik</h2>
+                <p>Developer</p>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><span class="icon">🏠</span> Dashboard</li>
+                    <li><span class="icon">📂</span> Projects</li>
+                    <li><span class="icon">📝</span> Tasks</li>
+                    <li><span class="icon">⚙️</span> Settings</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <div class="greeting">
+                    <h1>Mission Control</h1>
+                    <p id="date-display">Tuesday, March 3, 2026</p>
+                </div>
+                <div class="status-badge">System Online</div>
+            </header>
+
+            <div class="grid">
+                <div class="card wide stats">
+                    <div class="stat-item">
+                        <h3>Active Projects</h3>
+                        <div class="value">1</div>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Git Commits</h3>
+                        <div class="value">2</div>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Uptime</h3>
+                        <div class="value">99.9%</div>
+                    </div>
+                </div>
+
+                <div class="card projects">
+                    <h3>Recent Project</h3>
+                    <div class="project-item">
+                        <div class="project-info">
+                            <h4>dev-dashboard</h4>
+                            <p>GitHub Repository Created</p>
+                        </div>
+                        <span class="status-dot online"></span>
+                    </div>
+                </div>
+
+                <div class="card tasks">
+                    <h3>Quick Tasks</h3>
+                    <ul class="task-list">
+                        <li class="completed"><span>Set up Git Profile</span></li>
+                        <li class="completed"><span>Generate SSH Keys</span></li>
+                        <li class="completed"><span>Connect to GitHub</span></li>
+                        <li><span>Add CSS Styling</span></li>
+                        <li><span>Deploy to Vercel/GitHub Pages</span></li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        const dateDisplay = document.getElementById('date-display');
+        const now = new Date();
+        const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        dateDisplay.innerText = now.toLocaleDateString('en-US', options);
+    </script>
+</body>
+
+</html>
